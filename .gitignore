@@ -1,0 +1,56 @@
+# This repository is PUBLIC. It holds the finished preview site and nothing else.
+
+# 1. Every hidden file or folder is private unless it is named here.
+#    Covers .env, .dev.vars, .wrangler, .claude, .impeccable, .ssh, .aws, .npmrc, .netrc, .vscode, .idea, .DS_Store ...
+.*
+!.gitignore
+!.nojekyll
+
+# 2. Keys, tokens and credentials, whatever they are called
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+*.ovpn
+id_rsa*
+id_ed25519*
+*secret*
+*credential*
+*token*
+service-account*.json
+
+# 3. Client papers: a filled-in questionnaire or a scan must never land here
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+*.doc
+*.docx
+*.pdf
+*.zip
+*.eml
+*.msg
+!/downloads/usa-visa-questionnaire.xlsx
+!/downloads/uk-visa-questionnaire.xlsx
+
+# 4. Source, working notes, databases, logs and backups
+/data/
+/functions/
+/scripts/
+/assets/*.pdf
+/assets/*.xlsx
+node_modules/
+wrangler.toml
+*.md
+*.sql
+*.sqlite*
+*.db
+*.log
+*.bak
+*.orig
+*.swp
+*~
+~$*
