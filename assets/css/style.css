@@ -513,3 +513,6 @@ main > .gate { margin-top: var(--frame); padding-top: clamp(8.5rem, 22svh, 13rem
 .prices tbody b { display: inline-block; min-width: 6.5rem; }
 .prices td:last-child { width: 38%; font-size: inherit; }
 .prices { padding-top: var(--room); }
+
+.iata { display: block; width: 7.5rem; height: auto; }
+.foot-mark .iata { width: 6.5rem; margin-top: 1.5rem; }
